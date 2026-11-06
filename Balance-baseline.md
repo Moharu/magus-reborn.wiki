@@ -1,3 +1,5 @@
+**Superseded by [[Balance dev 27bdeec|Balance-dev-27bdeec]]: this static estimate predates the GCD and engine fixes.**
+
 **STATIC ESTIMATE, PRE-SIMULATOR. Computed from code at dev 6b3edf8, not from a simulation.**
 
 # Balance baseline: 60 s vs training dummy
