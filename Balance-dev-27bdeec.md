@@ -1,3 +1,5 @@
+**Superseded by [[Balance v0.1.0|Balance-v0.1.0]], the release run on tag v0.1.0. Its results are identical to this page.**
+
 **PRE-RELEASE, simulator run on dev 27bdeec, not a tagged release**
 
 # Balance dev 27bdeec: 60 s vs training dummy
