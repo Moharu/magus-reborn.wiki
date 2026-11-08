@@ -1,3 +1,5 @@
+**SUPERSEDED by v0.2.0: see [[Balance v0.2.0|Balance-v0.2.0]].**
+
 **RELEASE v0.1.0: simulator run on the tagged code. All figures are simulator output, not static estimates.**
 
 # Balance v0.1.0: 60 s vs training dummy
