@@ -2,6 +2,7 @@
 
 DPS reports against a 60 s training dummy, newest first. Release reports are named after their tag.
 
+- [[Balance v0.3.0|Balance-v0.3.0]]: release `v0.3.0` (commit `7f836bf`, `ENGINE_VERSION` `reborn-0.3.0`), simulator run on the tagged code, identical numbers to v0.2.0 (no spell or simulator change)
 - [[Balance v0.2.0|Balance-v0.2.0]]: release `v0.2.0` (commit `53ab908`, `ENGINE_VERSION` `reborn-0.2.0`), simulator run on the tagged code, 0.2 loadout shape (90 loadouts)
 - [[Balance v0.1.0|Balance-v0.1.0]]: superseded by v0.2.0, release `v0.1.0` (commit `930880b`, `ENGINE_VERSION` `reborn-0.1.0`), simulator run on the tagged code
 - [[Balance dev 27bdeec (pre-release)|Balance-dev-27bdeec]]: superseded, pre-release simulator run on dev `27bdeec`, not a tagged release (same results as v0.1.0)
