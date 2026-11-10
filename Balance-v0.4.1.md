@@ -135,7 +135,7 @@ Same as v0.4.0.
 
 ## Arena
 
-CI Fire-vs-Frost run: https://github.com/Moharu/magus-reborn/actions/runs/42746144334 measured Fire 50.7% vs Frost 49.1%, inside the owner's 47 to 53% target (v0.4.0: Fire 54.8% vs Frost 44.9%, [run](https://github.com/Moharu/magus-reborn/actions/runs/42719890558)). That figure is the CI's, not reproduced here. The dummy cannot explain the move: the dummy's best Frost DPS did not change between v0.4.0 and v0.4.1 (8.44 both), so the Arena shift comes from the Frostbolt and Icy Touch buffs mattering in duels (a fight that includes survival, interaction and Frost Fever/Icy Touch use), which this simulator does not model.
+CI Fire-vs-Frost run: https://github.com/Moharu/magus-reborn/actions/runs/42746144334 measured Fire 50.7% vs Frost 49.1%, inside the owner's 47 to 53% target (v0.4.0: Fire 54.8% vs Frost 44.9%, [run](https://github.com/Moharu/magus-reborn/actions/runs/42719890558)). That figure is the CI's, not reproduced here. The dummy does not show the move: the best Frost dummy DPS is the same in both releases (8.44), because the top rotation casts neither Frostbolt nor Icy Touch. The release's only Frost balance change is those two buffs; whether they account for the Arena shift is an inference, not something this simulator measures (it has no survival or PvP interaction).
 
 ## Reproduce
 
